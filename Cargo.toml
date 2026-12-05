@@ -34,7 +34,7 @@ chrono = { version = "0.4", default-features = false, features = [
     "clock",
 ] }
 # Gelbooru/Rule34 return double-HTML-encoded tag names.
-html-escape = "0.2"
+html-escape = "0.3"
 
 # GUI. `wgpu` + `advanced` match iced_ruffle (shared wgpu device); `image` for
 # thumbnails/full images; `tokio` drives async Tasks (reqwest fetches).
